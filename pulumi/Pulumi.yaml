@@ -1,0 +1,3 @@
+name: serverless-iac-evaluation-pulumi
+runtime: nodejs
+description: AWS API Gateway HTTP API with Lambda proxy integration using Pulumi

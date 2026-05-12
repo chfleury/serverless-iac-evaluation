@@ -1,0 +1,12 @@
+{
+  "name": "@serverless-eval/shared-handler",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc --outDir dist --rootDir src"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.145",
+    "typescript": "^5.4.5"
+  }
+}
