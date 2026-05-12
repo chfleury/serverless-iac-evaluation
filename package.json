@@ -1,0 +1,24 @@
+{
+  "name": "serverless-iac-evaluation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "sst:dev": "sst dev",
+    "sst:deploy": "sst deploy",
+    "sst:remove": "sst remove",
+    "pulumi:preview": "pulumi preview --cwd pulumi",
+    "pulumi:deploy": "pulumi up --cwd pulumi",
+    "pulumi:destroy": "pulumi destroy --cwd pulumi"
+  },
+  "dependencies": {
+    "@pulumi/aws": "^6.0.0",
+    "@pulumi/pulumi": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.145",
+    "@types/node": "^20.0.0",
+    "sst": "3",
+    "typescript": "^5.4.5"
+  }
+}

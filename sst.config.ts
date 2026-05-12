@@ -11,9 +11,9 @@ export default $config({
   async run() {
     const api = new sst.aws.ApiGatewayV2("Api", {
       routes: {
-        "GET /": "../shared/src/handler.handler",
-        "GET /{proxy+}": "../shared/src/handler.handler",
-        "POST /{proxy+}": "../shared/src/handler.handler",
+        "GET /": "./src/handler.handler",
+        "GET /{proxy+}": "./src/handler.handler",
+        "POST /{proxy+}": "./src/handler.handler",
       },
     });
 

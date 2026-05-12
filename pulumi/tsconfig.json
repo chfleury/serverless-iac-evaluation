@@ -9,6 +9,6 @@
     "skipLibCheck": true,
     "outDir": "bin"
   },
-  "include": ["index.ts"],
+  "include": ["."],
   "exclude": ["node_modules", "bin"]
 }

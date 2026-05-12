@@ -12,9 +12,9 @@ new aws.iam.RolePolicyAttachment("lambdaBasicExecution", {
   policyArn: aws.iam.ManagedPolicy.AWSLambdaBasicExecutionRole,
 });
 
-// Requires building the shared handler first: cd ../shared && npm run build
+// Requires building the handler first: npm run build (from repo root)
 const lambdaFn = new aws.lambda.Function("handler", {
-  code: new pulumi.asset.FileArchive("../shared/dist"),
+  code: new pulumi.asset.FileArchive("../dist"),
   runtime: aws.lambda.Runtime.NodeJS20dX,
   handler: "handler.handler",
   role: lambdaRole.arn,
